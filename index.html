@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FORMULÁRIO</title>
+
+    <!--LINKS-->
+
+    <link rel="stylesheet" href="estilo.css" />
+
+    <script src="index.js" defer></script>
+  </head>
+  <body>
+    <div class="card">
+      <header>
+        <h1>CRIAR CONTA</h1>
+        <img src="img/logout.png" alt="logout" />
+      </header>
+
+      <form class="info">
+        <div>
+          <label for="firstname">Primero nome</label><br />
+          <input type="text" id="firstname" placeholder="Fulano"/><br />
+          <span id="nome"></span><br />
+
+          <label for="nascimento">Nascimento</label><br />
+          <input type="date" id="nascimento" /><br />
+          <span id="data"></span><br />
+
+          <label for="senha">Digite sua senha</label><br />
+          <input type="password" id="senha" /><br />
+          <span id="chave"></span><br />
+        </div>
+        
+        <div id="div-info">
+          <label for="lastname">Último nome</label><br />
+          <input type="text" id="lastname" placeholder="De tal"/><br />
+          <span id="sobrenome"></span><br />
+
+          <label for="email">E-mail</label><br />
+          <input type="email" id="email" required placeholder="exemp@gmail.com" /><br />
+          <span id="conta"></span><br />
+
+          <label for="Csenha">Confirmar senha</label><br />
+          <input type="password" id="Csenha" placeholder="" /><br />
+          <span id="chaveC"></span><br />
+        </div>
+      </form>
+
+      <form class="info2">
+
+        <p>Gênero (opcional)</p>
+
+        <input type="radio" name="Gênero" id="masc" />
+        <label for="masc">Masculino</label>
+
+        <input type="radio" name="Gênero" id="fem" />
+        <label for="fem">Feminino</label>
+
+        <input type="radio" name="Gênero" id="outro" />
+        <label for="outro">Outro</label>
+        <br>
+        <span id="genero"></span>
+      </form>
+
+      <div>
+        <button
+          style="display: flex; justify-content: center; align-items: center"
+          onclick="enviar()"
+          <img
+          src="img/check.png"
+          alt="checkIcon"
+          style="margin-right: 5px"
+          >
+          <p>Criar Conta</p>
+        </button>
+      </div>
+    </div>
+  </body>
+</html>
